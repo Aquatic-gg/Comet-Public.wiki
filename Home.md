@@ -1,0 +1,1 @@
+Comet is a general particle effects creation plugin, currently aimed at configuration via json. A Kotlin DSL for plugin developers is planned.
