@@ -1,3 +1,4 @@
+## Particle
 Particle Lifetime Components define when a particle is alive. Currently the only component is particle_lifetime_expression and has 2 usages:
 ```json
 "particle_lifetime_expression": {
@@ -13,3 +14,11 @@ Every tick the particle checks whether its life is greater than the maximum life
 ```
 
 This is essentially identical to the first example, as particle will die after its age is 300 ticks.
+
+## Emitter
+For emitters, the only available component so far is "timed_emitter_lifetime" and only supports "expiration_expression" and can be used like:
+```json
+"timed_emitter_lifetime": {
+      "expiration_expression": "emitter.age - 100.0"
+    }
+```
