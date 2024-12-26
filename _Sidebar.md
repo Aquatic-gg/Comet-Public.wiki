@@ -1,5 +1,6 @@
 [Home](https://github.com/Aquatic-gg/Comet-Public/wiki) \
 [Basics](https://github.com/Aquatic-gg/Comet-Public/wiki/Basics) \
+[Variables](https://github.com/Aquatic-gg/Comet-Public/wiki/Variables) \
 [Macros](https://github.com/Aquatic-gg/Comet-Public/wiki/Macros) \
 [Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Components)
 - [Sub Emitter](https://github.com/Aquatic-gg/Comet-Public/wiki/SubEmitter)
