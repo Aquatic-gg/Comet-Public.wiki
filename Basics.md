@@ -14,4 +14,7 @@ Try out /bloodparticle, /explosionparticle, and /fireparticle commands, as well 
 
 Comet supports javascript in most of its expressions. Right now, there are many user-friendly features missing which is why javascript is so prevalent in the example files. Don’t worry! You don’t need to know programming, the usage is very simple.
 
-IMPORTANT: ADD A DECIMAL TO ALL NUMBERS. THIS WILL NOT BE NECESSARY LATER, but right now if you want to just have 7 somewhere, you need to use 7.0 instead. And make sure you remember quotes!
+IMPORTANT: ADD A DECIMAL TO ALL NUMBERS. THIS WILL NOT BE NECESSARY LATER, but right now if you want to just have 7 somewhere, you need to use 7.0 instead. And make sure you remember quotes! Also, whenever specifying any text, such as in sub emitters or textures, you MUST put `\"` around the text. This will be made optional in the future. So for example if you want to specify for a particle to use a particle sprite, you must do:
+```json
+"sprite": "\"particle\""
+```
