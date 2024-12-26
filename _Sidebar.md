@@ -10,3 +10,4 @@
 - [Rotation Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Rotation-Components)
 - [Lifetime Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Lifetime-Components)
 - [Color Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Color-Components)
+- [Sprite Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Sprite-Components)
