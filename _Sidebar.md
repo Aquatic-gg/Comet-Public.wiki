@@ -6,3 +6,4 @@
 - [Rate Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Rate-Components)
 - [Shape Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Shape-Components)
 - [Position Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Position-Components)
+- [Scale Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Scale-Components)
