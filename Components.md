@@ -2,14 +2,6 @@ Components are how emitters are defined. For every emitter you must specify:
 - A "display_type", which corresponds to the Billboard types (currently "center" and "fixed")
 - Rate component
 - Shape component
-Shape defines the offset from the origin for a particle. “emitter_shape_point” is currently the only offset component. This spawns particles at an offset. In this case, all the values are 0, so there is no offset. But here you could also use variables to change it. For example in explosion_projectile, you could have:
-```json
-"emitter_shape_point": {
-     "offset": ["0.0", "emitter.age", "0.0"]
-}
-```
-, which would make the particles spawn higher as the emitter got older.
-
 - Position component
 The position component supports more complicated motion and should be preferred over the shape component. Currently, there are 2 available ones: motion_position_component and expression_position.
 
