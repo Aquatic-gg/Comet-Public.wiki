@@ -2,6 +2,8 @@ Main plugin folder is in /plugins/Comet/
 
 Effects are defined as .json files inside, and can be spawned with /customparticle <name>, for example /customparticle fire_bright.
 
+Overview: Use Macros and Components to define your effects; use variables defined in the Variables page in order to have more advanced functionality. Look at existing effects for examples.
+
 Models (not currently well supported) are defined in /Comet/models/ and each model must have its own folder; the name of the folder is how it'll be referenced in configurations. Check out the example "thingy" model as a reference.
 
 In /Comet/textures are where you should place textures which you will use in particles. For simple textures, it must be a square image. If you want animation, you can have a wider texture. In this case, the texture's width must be a multiple of its height (for example 32 wide by 16 high, 48x16, etc).
