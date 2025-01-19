@@ -4,6 +4,7 @@
 [Macros](https://github.com/Aquatic-gg/Comet-Public/wiki/Macros) \
 [Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Components)
 - [Events](https://github.com/Aquatic-gg/Comet-Public/wiki/Events)
+- [Actions](https://github.com/Aquatic-gg/Comet-Public/wiki/Actions)
 - [Rate Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Rate-Components)
 - [Position Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Position-Components)
 - [Scale Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Scale-Components)
