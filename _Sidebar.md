@@ -3,8 +3,7 @@
 [Variables](https://github.com/Aquatic-gg/Comet-Public/wiki/Variables) \
 [Macros](https://github.com/Aquatic-gg/Comet-Public/wiki/Macros) \
 [Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Components)
-- [Emitter Bundling](https://github.com/Aquatic-gg/Comet-Public/wiki/Emitter-Bundling)
-- [Sub Emitter](https://github.com/Aquatic-gg/Comet-Public/wiki/SubEmitter)
+- [Events](https://github.com/Aquatic-gg/Comet-Public/wiki/Events)
 - [Rate Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Rate-Components)
 - [Position Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Position-Components)
 - [Scale Components](https://github.com/Aquatic-gg/Comet-Public/wiki/Scale-Components)
