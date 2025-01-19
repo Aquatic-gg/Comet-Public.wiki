@@ -20,4 +20,4 @@ Let's break this down:
 - "input" here acts as the "x value" of the function. Note that this supports javascript.
 - "x" and "y" refer to points which will be interpolated between. Reading this with context, these basically mean "when the particle's age is 0, the size should be 3; when the particle's age is 25, the size should be 0". What this macro does is replace any instance of "size" with an expression which takes in the particle's age and outputs some number. The "input" is independent for each particle/emitter.
 
-Instead of "hermite" you can also use "catmull" in the same manner.
+Instead of "hermite" you can also use "catmull" or "linear" in the same manner.
