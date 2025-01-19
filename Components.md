@@ -1,7 +1,6 @@
 Components are how emitters are defined. For every emitter you must specify:
 - A "display_type", which corresponds to the Billboard types (currently "center" and "fixed")
 - Rate component
-- Shape component
 - Position component
 - Scale component
 - Rotation component
